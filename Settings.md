@@ -1,3 +1,7 @@
+Better Rolls 2 comes with a variety of settings:
+
+![Settings](https://github.com/javierriveracastro/betteroll-swade/blob/version_2/docs/img/module-settings.jpg?raw=true)
+
 # Optional rules
 
 ![Optional](https://github.com/javierriveracastro/betteroll-swade/blob/version_2/docs/img/optional-rules.jpg?raw=true)
