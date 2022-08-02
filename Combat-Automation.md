@@ -1,8 +1,9 @@
 Better Roll 2 can account the following:
-- Distance, taking in account height.
-- Gang Up
-- Illumination
-- Size/Scale Modifier
+- [Distance, taking in account height](https://github.com/javierriveracastro/betteroll-swade/wiki/Combat-Automation#distance).
+- [Gang Up](https://github.com/javierriveracastro/betteroll-swade/wiki/Combat-Automation#gang-up)
+- [Illumination](https://github.com/javierriveracastro/betteroll-swade/wiki/Combat-Automation#illumination)
+- [Size/Scale Modifier](https://github.com/javierriveracastro/betteroll-swade/wiki/Combat-Automation#sizescale-modifier)
+- [Shaken/Stunned](https://github.com/javierriveracastro/betteroll-swade/wiki/Combat-Automation#shaken-automation)
 
 # Distance
 Make sure your scene has the right distance measures to get best result.
@@ -40,8 +41,8 @@ You can learn about Size/Scale at p106 in the SWADE Core rules.
 ![Size/Scale Example](https://github.com/javierriveracastro/betteroll-swade/blob/version_2/docs/img/combatautomation05.jpg?raw=true)
 
 
-# Shaken automation
+# Shaken/Stunned
 
-When you are in a combat and a turn starts for a shaken character, a card to roll spirit automatically appears on chat.
+When you are in a combat and a turn starts for a character who is Shaken or Stunned, a card appears in the chat asking for a roll to remove the condition.
 
 This behaviour can be removed by a setting.
