@@ -3,7 +3,7 @@ Better Roll 2 can account the following:
 - [Gang Up](https://github.com/javierriveracastro/betteroll-swade/wiki/Combat-Automation#gang-up)
 - [Illumination](https://github.com/javierriveracastro/betteroll-swade/wiki/Combat-Automation#illumination)
 - [Size/Scale Modifier](https://github.com/javierriveracastro/betteroll-swade/wiki/Combat-Automation#sizescale-modifier)
-- [Shaken/Stunned](https://github.com/javierriveracastro/betteroll-swade/wiki/Combat-Automation#shaken-automation)
+- [Shaken/Stunned](https://github.com/javierriveracastro/betteroll-swade/wiki/Combat-Automation#shakenstunned)
 
 # Distance
 Make sure your scene has the right distance measures to get best result.
