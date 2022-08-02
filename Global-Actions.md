@@ -100,7 +100,7 @@ This group of fields are used to select when the action is available, you will n
   ],
 ```
 
-# Macros:
+# Macros
 The following variables are pre-populated in a macro run from global actions for macro writer convenience.
 Note that all info is already stored in the message, all the other are just conveniences.
 
