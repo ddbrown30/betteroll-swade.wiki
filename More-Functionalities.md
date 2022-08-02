@@ -12,9 +12,9 @@ The module comes with some custom bennies that can be found in the assets/bennie
 
 Currently, it ships with some classical roman and greek coins.
 
-# Global actions.
+# Global actions
 
-The module let's you define your own actions, see this [GLOBAL ACTIONS](global_actions.md):
+The module let's you define your own actions, see this [GLOBAL ACTIONS](https://github.com/javierriveracastro/betteroll-swade/wiki/Global-Actions):
 
 # Macros and API
 
