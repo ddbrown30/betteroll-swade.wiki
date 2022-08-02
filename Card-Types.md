@@ -2,7 +2,7 @@
 
 This is the card that is shown after clicking on an attribute name:
 
-![Attribute card more options](docs/img/Attribute_car_more_options.png)
+![Attribute card more options](https://github.com/javierriveracastro/betteroll-swade/blob/version_2/docs/img/Attribute_car_more_options.png?raw=true)
 
 # Skill card
 
