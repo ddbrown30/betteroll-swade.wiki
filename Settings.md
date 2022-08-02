@@ -1,8 +1,8 @@
 # Optional rules
 
-![Optional](img/optional-rules.jpg)
+![Optional](https://github.com/javierriveracastro/betteroll-swade/blob/version_2/docs/img/optional-rules.jpg?raw=true)
 
-This setting allows you to quickly enable optional rules. Currently, only _Gritty Damage_ is supported.
+This setting allows you to quickly enable optional rules. For more advanced custom rules you can use [Global Actions](https://github.com/javierriveracastro/betteroll-swade/wiki/Global-Actions).
 
 # Better Rolls 2 card configuration
 
