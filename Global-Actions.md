@@ -374,7 +374,54 @@ Here are examples for Special Abilities (N)PCs might have in SWADE.
   
 ## Pathfinder for Savage Worlds  
 Below is a list of actions for the Savage Pathfinder setting. Some basic actions from SWADE (see above) are applicable as well.  
-  
+
+### Combat Options
+SWPF adds new combat options like Desperate Attack which is listed as an example below.
+
+**Desperate Attack**
+Due to the nature of desperate attack, two global actions are needed:
+```json
+{
+    "id": "DESPERATE_ATTACK-2",
+    "name": "Desperate Attack +2",
+    "button_name": "Desperate Attack +2",
+    "skillMod": "2",
+    "dmgMod": "-2",
+    "and_selector": [
+        {
+            "selector_type": "skill",
+            "selector_value": "fighting"
+        },
+        {
+            "selector_type": "item_type",
+            "selector_value": "weapon"
+        }
+    ],
+    "group": "Attack options"
+}
+```
+
+```json
+{
+    "id": "DESPERATE_ATTACK-4",
+    "name": "Desperate Attack +4",
+    "button_name": "Desperate Attack +4",
+    "skillMod": "4",
+    "dmgMod": "-4",
+    "and_selector": [
+        {
+            "selector_type": "skill",
+            "selector_value": "fighting"
+        },
+        {
+            "selector_type": "item_type",
+            "selector_value": "weapon"
+        }
+    ],
+    "group": "Attack options"
+}
+```
+
 ### Edges  
 These are examples enabled by learned Edges from Savage Pathfinder.  
   
