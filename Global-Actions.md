@@ -397,7 +397,7 @@ Due to the nature of desperate attack, two global actions are needed:
             "selector_value": "weapon"
         }
     ],
-    "group": "Attack options"
+    "group": "BRSW.AttackOption"
 }
 ```
 
@@ -418,7 +418,7 @@ Due to the nature of desperate attack, two global actions are needed:
             "selector_value": "weapon"
         }
     ],
-    "group": "Attack options"
+    "group": "BRSW.AttackOption"
 }
 ```
 
