@@ -375,7 +375,7 @@ Here are examples for Special Abilities (N)PCs might have in SWADE.
 ## Pathfinder for Savage Worlds  
 Below is a list of actions for the Savage Pathfinder setting. Some basic actions from SWADE (see above) are applicable as well.  
 
-### Combat Options
+### Attack Options
 SWPF adds new combat options like Desperate Attack which is listed as an example below.
 
 **Desperate Attack**  
