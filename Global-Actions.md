@@ -378,7 +378,7 @@ Below is a list of actions for the Savage Pathfinder setting. Some basic actions
 ### Combat Options
 SWPF adds new combat options like Desperate Attack which is listed as an example below.
 
-**Desperate Attack**
+**Desperate Attack**  
 Due to the nature of desperate attack, two global actions are needed:
 ```json
 {
