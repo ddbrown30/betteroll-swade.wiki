@@ -372,6 +372,25 @@ Here are examples for Special Abilities (N)PCs might have in SWADE.
 }
 ```
   
+## Fantasy Companion  
+Below is a list of actions for the Fantasy Companion for SWADE.
+
+### Edges  
+**Savagery**
+```
+{
+  "id":"Savagery",
+  "name":"Wild Attack (Savagery)",
+  "button_name":"Wild Attack (Savagery)",
+  "dmgMod": "+4",
+  "and_selector": [
+    {"selector_type": "actor_has_edge", "selector_value":"Savagery"}, 
+    {"selector_type": "skill", "selector_value": "Fighting"}
+  ],
+  "group": "Fantasy Companion"  
+}  
+```
+
 ## Pathfinder for Savage Worlds  
 Below is a list of actions for the Savage Pathfinder setting. Some basic actions from SWADE (see above) are applicable as well.  
 
