@@ -377,7 +377,7 @@ Below is a list of actions for the Fantasy Companion for SWADE.
 
 ### Edges  
 **Savagery**
-```
+```json
 {
   "id":"Savagery",
   "name":"Wild Attack (Savagery)",
