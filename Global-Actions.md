@@ -55,6 +55,7 @@ If this action is checked it will add a penalty of 4 to the skill roll and a bon
 * extra_text: Extra text to be shown in the card, it accepts HTML.
 * overrideAp: Override the Armor Penetration value of the item.
 * multiplyDmgMod: Multiply the final damage by this number.
+* self_add_status: Add that status to the token making the roll.
 
 **Selector fields:**
 
