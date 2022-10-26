@@ -21,3 +21,5 @@ The module let's you define your own actions, see this [GLOBAL ACTIONS](https://
 The following information assumes a passing knowledge of both javascript and Foundry API. It's geared towards macro or module developers.
 
 The module exposes an API in game.brsw.
+
+`game.brsw.add_actions(actions): Can be used to add an array of actions to the available ones. The array should be in the same format as builtin-actions.js. The array is cleared when reloading and should be set again`
