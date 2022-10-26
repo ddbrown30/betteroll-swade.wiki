@@ -22,4 +22,4 @@ The following information assumes a passing knowledge of both javascript and Fou
 
 The module exposes an API in game.brsw.
 
-`game.brsw.add_actions(actions): Can be used to add an array of actions to the available ones. The array should be in the same format as builtin-actions.js. The array is cleared when reloading and should be set again`
+* game.brsw.add_actions(actions): Can be used to add an array of actions to the available ones. The array should be in the same format as builtin-actions.js. The array is cleared when reloading and should be set again
