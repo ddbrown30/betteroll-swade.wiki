@@ -83,6 +83,7 @@ This group of fields are used to select when the action is available, you will n
 * item_additional_stat_xxx: This works like actor_additional_stat_xxx but applies to items.
 * faction: If `selector_value` is 'same' this will make the action appear when token from the same disposition is targeted. When the value is another it will make the action appear when the targeted token disposition is different from acting.
 * gm_action: A selector with this value will make the action appear in the dm modifiers above the char window.
+* is_wildcard: This will show the action if the character is a Wildcard. If the value is "false" it will only show the card for extras
 
 **Complex Selectors:**
 * and_selector: Takes a list of the above selectors and executes the action if all are true i.e: 'and_selector'. As an example the following json will select and item that uses fighting skill and is owned by an actor whose name includes Jhon.
