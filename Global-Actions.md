@@ -80,7 +80,7 @@ This group of fields are used to select when the action is available, you will n
 * target_has_hindrance: This action is like actor_has_edge but fires for target hindrances
 * target_has_major_hindrance: This other action only fires when the target has a major hindrance that includes the text in the value.
 * target_has_effect: String selector; works similar to `actor_has_effect` but checks for active effects on the target instead.
-* item_description_includes: This action will be shown if the item description includes the value.
+* item_description_includes: This action will be shown if the item description or trappings includes the value.
 * actor_additional_stat_xxx: This action will be present if an actor has an additional stat named xxx and its value is equal to what is in selector_value. You need to substitute xxx with the additional stat name.
 * item_additional_stat_xxx: This works like actor_additional_stat_xxx but applies to items.
 * faction: If `selector_value` is 'same' this will make the action appear when token from the same disposition is targeted. When the value is another it will make the action appear when the targeted token disposition is different from acting.
