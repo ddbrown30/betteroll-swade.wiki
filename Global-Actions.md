@@ -74,6 +74,7 @@ This group of fields are used to select when the action is available, you will n
 * actor_has_hindrance: Like the last two, but for hindrances.
 * actor_has_major_hindrance: This one only matches is the hindrance is major.
 * actor_has_ability: Like the last three, but for special abilities.
+* actor_has_item: Matches when the actor has an "item" (Weapon, Armor, Shield, Gear, Consumable) with the same name as the value (exact name) 
 * all: It will always show this action.
 * actor_has_joker: The action will only be avaliable when the actor is in combat and has drawn a joker.
 * target_has_edge: This action will be avaliable if PRIOR TO CLICKING the icon, the user has selected a target that has some edge.
