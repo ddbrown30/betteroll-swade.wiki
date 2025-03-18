@@ -66,7 +66,7 @@ If this action is checked it will add a penalty of 4 to the skill roll and a bon
 * `add_wild_die`: If true a wild die will be added to the roll even if it normally doesn't have one.
 * `avoid_exploding_damage`: If this is set to "true" damage will not explode (like when attacking objects)
 * `replaceExisting`: If this is set to "true" this action will replace the default action in BR2. See Blind example below.
-* `aimingIgnoreMod`: Used for Aiming actions. Determines maximum amount of penalties that can be ignored by this action. (See aiming_ignores.)
+* `aimingIgnoreMod`: Used for Aiming actions. Determines the maximum amount of penalties that can be ignored by this action. (See aiming_ignores.)
 * `aiming_ignores`: Marks this action as having penalties that can ignored by Aiming. e.g. Penalties from Cover can be ignored by Aiming.
 
 ### Selector fields
